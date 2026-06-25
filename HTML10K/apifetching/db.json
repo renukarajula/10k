@@ -1,0 +1,53 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Renu",
+      "course": "CSE",
+      "year": 4
+    },
+    {
+      "id": "2",
+      "name": "Pintu",
+      "course": "ECE",
+      "year": 3
+    },
+    {
+      "id": "3",
+      "name": "Nags",
+      "course": "IT",
+      "year": 4
+    },
+    {
+      "name": "Sravs",
+      "course": "CSE",
+      "year": 2,
+      "id": "E0cUCnM7S4k"
+    },
+    {
+      "name": "Cherry",
+      "course": "B.Pharma",
+      "year": 3,
+      "id": "VEIqE4Lyzbs"
+    },
+    {
+      "name": "Cherry",
+      "course": "B.Pharma",
+      "year": 3,
+      "id": "07Sp_MHZTIY"
+    },
+    {
+      "name": "Roopa",
+      "course": "B.A",
+      "year": 1,
+      "id": "BMfTvY-kF1c"
+    },
+    {
+      "name": "Roopaaa",
+      "course": "B.A",
+      "year": 1,
+      "id": "ZyuUK1mWuHE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
